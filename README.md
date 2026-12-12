@@ -1,24 +1,21 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/next/public/assets/syntax-pixel-banner-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/next/public/assets/syntax-pixel-banner-light.png" />
-    <img alt="Syntax Beta" src="https://raw.githubusercontent.com/syntax-platform/syntax/next/public/assets/syntax-pixel-banner-light.png" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/main/public/assets/syntax-pixel-banner-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/syntax-platform/syntax/main/public/assets/syntax-pixel-banner-light.png" />
+    <img alt="Syntax Beta" src="https://raw.githubusercontent.com/syntax-platform/syntax/main/public/assets/syntax-pixel-banner-light.png" width="100%" />
   </picture>
 </p>
 
 <h1 align="center">Syntax Beta</h1>
 
-<p align="center">The GitHub Pages target for Syntax Beta builds.</p>
+<p align="center">The old GitHub Pages target for Syntax Beta builds.</p>
 
-## What Is Here
+> [!IMPORTANT]
+> **Retired.** Syntax now ships a nightly build to [syntax-dev](https://github.com/syntax-platform/syntax-dev) and Stable to [syntax-platform.github.io/syntax](https://syntax-platform.github.io/syntax/). No workflow publishes here any more. This repository will be archived and kept read-only for its history. Issues and pull requests go to [syntax-platform/syntax](https://github.com/syntax-platform/syntax).
 
-This repository holds no source code. Its `gh-pages` branch is served at [syntax-platform.github.io/syntax-beta](https://syntax-platform.github.io/syntax-beta/). Today it shows only a placeholder page: no Beta build has been published yet.
+## What It Was
 
-The `beta-release` workflow on the `main` branch of [syntax-platform/syntax](https://github.com/syntax-platform/syntax) is the only writer. The rebuilt Syntax on `next` has no Beta workflow, so once `next` becomes `main` nothing will publish here.
-
-## Contributing
-
-Issues and pull requests go to [syntax-platform/syntax](https://github.com/syntax-platform/syntax), not here.
+The `gh-pages` branch, served at [syntax-platform.github.io/syntax-beta](https://syntax-platform.github.io/syntax-beta/), was written by the original app's `beta-release` workflow. No Beta build was ever published; it shows a placeholder page.
 
 ## License
 
